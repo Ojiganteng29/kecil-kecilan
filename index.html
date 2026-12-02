@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Raishaaa ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Container efek hati melayang -->
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <!-- Opsional: Ganti src dengan file lagu .mp3 pilihanmu -->
+  <audio id="bg-music" autoplay loop>
+    <source src="Bruno_Mars_-_Just_Way_You_Are_(mp3.pm).mp3" type="audio/mpeg" />
+  </audio>
+  <button id="btn-music" class="music-toggle" aria-label="Putar atau jeda musik">🔇</button>
+
+  <main class="app-wrapper">
+    <!-- STEP 0: Kartu Pembuka -->
+    <section id="step-0" class="screen active">
+      <div class="glass-card">
+        <div class="illustration-box peek-bear" id="art-step-0"></div>
+        <h1 class="title-script">Hi Sayanggg</h1>
+        <p class="subtitle">
+          Aku tahu hari ini pasti capek banget habis kuliah seharian. Rebahan sebentar yok, aku punya sesuatu kecil-kecilan buat kamu.
+        </p>
+        <button class="btn-pink" id="btn-open">Buka Surat 💌</button>
+      </div>
+    </section>
+
+    <!-- STEP 1 - 5: Halaman Progress Hati -->
+    <section id="main-flow" class="screen hidden">
+      <!-- Progress Bar Atas -->
+      <header class="progress-header">
+        <div class="progress-labels">
+          <span>Energi Kamu</span>
+          <span id="progress-text">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </header>
+
+      <!-- STEP 1: 0% Amplop -->
+      <div id="stage-1" class="stage active">
+        <div class="envelope-wrapper" id="envelope-btn" title="Klik amplop untuk membuka">
+          <div id="art-envelope"></div>
+        </div>
+      </div>
+
+      <!-- STEP 2: 25% -->
+      <div id="stage-2" class="stage hidden">
+        <div class="illustration-box" id="art-step-2"></div>
+        <p class="message-center">
+          Pasti capek banget ya hari ini? Duduk berjam-jam, nyimak materi, belum lagi kalau ada tugas dan macet di jalan.  Kamu hebat banget udah bisa ngelewatin semuanya sampai detik ini.
+        </p>
+        <button class="btn-pink" data-next="3" data-percent="50">Lanjut baca 🤍</button>
+      </div>
+
+      <!-- STEP 3: 50% -->
+      <div id="stage-3" class="stage hidden">
+        <div class="illustration-box" id="art-step-3"></div>
+        <p class="message-center">
+         Sekarang waktunya kamu istirahat. Taruh dulu semua beban pikiran soal tugas atau kampus, kasih waktu buat diri kamu sendiri buat tarik napas dan tenang.
+        </p>
+        <button class="btn-pink" data-next="4" data-percent="75">Masih Ada Lagi ✨</button>
+      </div>
+
+      <!-- STEP 4: 75% -->
+      <div id="stage-4" class="stage hidden">
+        <div class="letter-body">
+          <p>Sayanggg..</p>
+          <p>
+          Makasih ya udah berjuang keras hari ini. Aku bangga banget sama kamu yang selalu semangat ngejalanin kuliah, walaupun kadang capeknya gak ketulungan.
+          </p>
+          <p>
+         Jangan sampai telat makan dan minum air putih yang banyak ya. Kalau mata masih berat, langsung tidur aja, maaf yaa udah nungguin yang kecil-kecilan sampai selarut ini. 
+          </p>
+          <p>
+           Inget ya, kamu gak sendirian. Kapan pun kamu butuh tempat cerita atau sekadar pengen ngeluh soal hari ini, aku selalu ada di sini buat dengerin kamu. ❤️
+          </p>
+        </div>
+        <button class="btn-pink" data-next="5" data-percent="100">Peluk Jauh Dulu 💗</button>
+      </div>
+
+      <!-- STEP 5: 100% -->
+      <div id="stage-5" class="stage hidden">
+        <div class="illustration-box" id="art-step-5"></div>
+        <p class="message-center">
+          Selamat istirahat ya, Sayang. Semoga capeknya cepet hilang dan besok kamu bangun dengan energi yang baru lagi. I lav you! ❤️
+        </p>
+        <div class="button-group">
+          <button class="btn-pink" id="btn-hug">Peluk Virtual 🫂</button>
+          <button class="btn-pink btn-secondary" id="btn-restart">Ulangi 💗</button>
+          <button class="btn-pink" id="btn-wa">Balas Pesan 💬</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Peluk Virtual -->
+  <div id="hug-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <p class="modal-text">Ini peluk virtual paling hangat buat kamu. Istirahat yang nyenyak ya sayang 🤍</p>
+      <div class="modal-actions">
+        <button id="btn-close-modal" class="modal-close-btn">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
